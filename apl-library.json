@@ -1,20 +1,20 @@
 {
-  "name": "spendline",
-  "package": "spendline",
-  "version": "1.0.0",
-  "title": "مكتبة spendline للغة APL",
-  "description": "مكتبة spendline للغة APL. كلمات عربية للغة APL تلف حزمة spendline.",
-  "entry": "spendline_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "spendline"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "spendline"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-spendline"
+ "name": "spendline",
+ "package": "spendline",
+ "version": "1.0.0",
+ "title": "مكتبة spendline للغة APL",
+ "description": "متابعة استهلاك النماذج وتكلفتها بأسماء عربية: الرموز والزمن والتسعير.",
+ "entry": "spendline_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "spendline"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "spendline"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-spendline"
 }
